@@ -11,7 +11,7 @@ function Skills() {
     const skillGroups = [
         {
             category: 'Programming Languages',
-            items: ['Python', 'Java', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'C++', 'C#', 'Flutter', 'Dart', 'R', 'SQL'],
+            items: ['Python', 'Java', 'HTML', 'CSS', 'JavaScript', 'TypeScript', 'Kotlin', 'C++', 'C#', 'Flutter', 'Dart', 'R', 'SQL'],
         },
         {
             category: 'Tools & Technologies',
@@ -23,7 +23,11 @@ function Skills() {
         },
         {
             category: 'Web & Mobile Development',
-            items: ['React', 'React Native', 'Angular'],
+            items: ['React', 'React Native', 'Expo', 'Angular'],
+        },
+        {
+            category: 'AI & Machine Learning',
+            items: ['MediaPipe Pose Estimation', 'Gradient-Boosted Trees', 'On-Device ML'],
         },
         {
             category: 'Backend & Cloud',
