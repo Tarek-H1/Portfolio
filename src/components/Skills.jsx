@@ -23,15 +23,19 @@ function Skills() {
         },
         {
             category: 'Web & Mobile Development',
-            items: ['React', 'React Native', 'Expo', 'Angular'],
+            items: ['React', 'React Native', 'Expo', 'Expo Router', 'Angular', 'Node.js', 'Redux', 'Zustand'],
         },
         {
             category: 'AI & Machine Learning',
-            items: ['MediaPipe Pose Estimation', 'Gradient-Boosted Trees', 'On-Device ML'],
+            items: ['MediaPipe Pose Estimation', 'Computer Vision', 'Gradient-Boosted Trees', 'Feature Engineering', 'On-Device ML'],
         },
         {
             category: 'Backend & Cloud',
-            items: ['Flask', 'AWS'],
+            items: ['Flask', 'PostgreSQL', 'AWS', 'Cloudflare'],
+        },
+        {
+            category: 'Android Native & Media',
+            items: ['Kotlin', 'MediaCodec', 'MediaMuxer', 'AndroidX Media3', 'Expo Modules API', 'MMKV'],
         },
     ];
 
